@@ -1,0 +1,22 @@
+{
+  "source_events": "data/sample_events/transactions.jsonl",
+  "processed_output": "data/output/processed_transactions.jsonl",
+  "rejected_output": "data/output/rejected_transactions.jsonl",
+  "metrics_output": "monitoring/pipeline_metrics.json",
+  "risk_threshold": 75,
+  "supported_currencies": [
+    "USD"
+  ],
+  "required_fields": [
+    "event_id",
+    "transaction_id",
+    "customer_id",
+    "merchant_id",
+    "amount",
+    "currency",
+    "channel",
+    "event_ts",
+    "status",
+    "risk_score"
+  ]
+}
